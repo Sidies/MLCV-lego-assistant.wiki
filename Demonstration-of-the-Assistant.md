@@ -7,10 +7,9 @@ This page is designed to showcase the capabilities of the project's assistant. O
 <img src="uploads/demonstration/startup.jpg" width=550>
 </div>
 We want to assemble a lego object. The projects assistant should help us with this task. First we need a computer that we connect with the Jetson Nano using a ethernet cable. In the image above you can see the Jetson Nano directly connected to a windows 11 client computer. The Lego object to be assembled lies on the left side of the image. Our next step is now to connect from the client computer to the Jetson Nano to start the projects startup script which runs the frontend and backend.
-<div align=center>
-![Putty_startup](assets/13236803/d4656d16-e8e1-4939-b9b5-3375591dbb69){width="600"}
-</div>
-https://github.com/Sidies/MLCV-lego-assistant/assets/13236803/d4656d16-e8e1-4939-b9b5-3375591dbb69
+
+https://github.com/Sidies/MLCV-lego-assistant/assets/13236803/14fe606a-9651-4e61-abbc-3706e1f4b428
+
 To connect to the Jetson Nano we use a program called [Putty](https://www.putty.org). In the video above you can see the process we used for the connection. For the connection we use the IP-address that we configured in the [installation][installation] guide and the username: `aiss` with the password: `123456`. After the connection is established we start the startup script for the single model with the prebuilt Jetson CSI camera. (read more about the single and combined model of the project here: [design decisions](design-decisions)) The following commands were used:
 ```
 cd ./AISS-Project

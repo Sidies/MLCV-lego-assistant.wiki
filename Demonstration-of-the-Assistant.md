@@ -20,16 +20,12 @@ After inputting these commands the startup takes some time for initialization. A
 # Using the Assistant
 > **INFO** It is not our intended mode of operation for the user to assemble or dismantle the object in front of the camera. In this demonstration it is only done for showcase, because we did not want to use a second camera.
 
-<div align=center>
-![Assembling](uploads/demonstration/usage_single_assemble.mp4){width="600"}
-</div>
+https://github.com/Sidies/MLCV-lego-assistant/assets/13236803/2cd7b374-f8f9-4487-be8f-3e65f3818c78
+
 After the startup is finished we can start using the assistant. In the video above you can see the process of assembling the lego object. The assistant is started by pressing the `Start Building` button in the web page. After the assistant is started we can start assembling the lego object. The assistant tells us what part to show next to the camera and how the parts should be assembled. 
  
-&nbsp;
+https://github.com/Sidies/MLCV-lego-assistant/assets/13236803/10ec0699-8373-497f-b5c0-9d704198d859
 
-<div align=center>
-![Dismantling](uploads/demonstration/usage_single_dismantle.mp4){width="600"}
-</div>
 If we assembled the lego object we can also dismantle it. For this we have to go into the building control section and uncheck the `Assemble` checkbox. After that the assistant will switch is modus and tell us which part to remove next.
 
 &nbsp;
